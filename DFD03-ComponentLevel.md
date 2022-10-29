@@ -1,1 +1,1 @@
-Component level DFD
+![Component level DFD](uploads/diagrams-DFD03-ComponentLevel.png)
